@@ -1,0 +1,12 @@
+.cont {
+  display: flex;
+  justify-content: space-between;
+}
+.cont1 {
+  width: 75vw;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}

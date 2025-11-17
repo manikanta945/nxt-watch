@@ -1,0 +1,24 @@
+.video {
+  height: 20vh;
+  width: 70vw;
+  margin-right: 30px;
+}
+.spacebetween {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flex {
+  width: 70vw;
+}
+.spacebetween1 {
+  display: flex;
+  justify-content: space-between;
+  width: 20vw;
+  align-items: center;
+}
+
+.dark1 {
+  background-color: black;
+  color: white;
+}

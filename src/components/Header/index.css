@@ -1,0 +1,31 @@
+.img {
+  height: 50px;
+}
+
+.img1 {
+  font-size: 50px;
+}
+
+.non-logo {
+  display: flex;
+  width: 30%;
+  height: 40%;
+  align-items: center;
+  justify-content: space-around;
+}
+
+button {
+  width: 45%;
+  color: black;
+  border-color: black;
+  background-color: transparent;
+  font-size: 30px;
+}
+.flex1 {
+  display: flex;
+  justify-content: space-between;
+}
+.black {
+  color: white;
+  border-color: white;
+}

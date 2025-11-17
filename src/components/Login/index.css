@@ -1,0 +1,30 @@
+.btn {
+  background-color: blue;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40vh;
+}
+
+.inr-container {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 5px 5px 5px 5px gray;
+  padding: 90px;
+}
+
+.img1 {
+  margin: 50px;
+  margin-top: 10px;
+}
+
+input {
+  height: 50px;
+}
+.p {
+  color: red;
+}
